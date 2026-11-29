@@ -18,7 +18,7 @@ from transformers import (
 )
 import pandas as pd
 
-st.title("BERT Multi-Class Sentiment Classification-type following")
+st.title("Multi-Class Sentiment Classification")
 #st.title('hello,time is wonderfully favorbale for picnic')
 #st.title('love you but melanclotic moments remian at time foolwed by great strange feelings?',)
 model_name = "takedarn/bert-tiny-sst2"
