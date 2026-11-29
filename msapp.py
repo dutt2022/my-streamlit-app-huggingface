@@ -1,14 +1,7 @@
-#uv pip install --upgrade transformers torch sentencepiece accelerate
-#uv add transformers torch sentencepiece accelerate
-#uv pip install --force-reinstall numpy scipy
-#pip install --upgrade transformers accelerate datasets
-#uv add --upgrade transformers accelerate datasets
 
 import os
 
-#os.environ["OPENBLAS_NUM_THREADS"] = "1"
-#os.environ["OMP_NUM_THREADS"] = "1"
-#os.environ["MKL_NUM_THREADS"] = "1"
+
 import streamlit as st
 import torch
 from transformers import (
