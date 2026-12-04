@@ -1,7 +1,7 @@
 
 Project Summary
 
-• Objective: Automatically classifies user-inputted text into sentiment categories (e.g., Positive, Negative, or Neutral) along with a confidence score.
+• Objective: Automatically classifies user-inputted text into sentiment categories (e.g., joy,angry,fear) along with a confidence score.
 
 • Tech Stack: Python, Hugging Face transformers, PyTorch/TensorFlow, and Streamlit.
 
